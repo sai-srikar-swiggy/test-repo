@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface text-gray-100 font-sans antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-surface;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-surface-border rounded;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface-card border border-surface-border rounded-xl p-4;
+  }
+
+  .stat-value {
+    @apply text-2xl font-bold font-mono;
+  }
+
+  .stat-label {
+    @apply text-xs text-gray-400 uppercase tracking-wide;
+  }
+
+  .badge-green {
+    @apply bg-success/20 text-success text-xs px-2 py-0.5 rounded-full font-medium;
+  }
+
+  .badge-red {
+    @apply bg-danger/20 text-danger text-xs px-2 py-0.5 rounded-full font-medium;
+  }
+
+  .badge-yellow {
+    @apply bg-warning/20 text-warning text-xs px-2 py-0.5 rounded-full font-medium;
+  }
+
+  .btn-primary {
+    @apply bg-brand hover:bg-brand-hover text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors;
+  }
+
+  .btn-danger {
+    @apply bg-danger/20 hover:bg-danger/40 text-danger text-sm font-medium px-4 py-2 rounded-lg transition-colors border border-danger/30;
+  }
+
+  .btn-ghost {
+    @apply hover:bg-white/5 text-gray-300 text-sm px-3 py-2 rounded-lg transition-colors;
+  }
+
+  .table-row {
+    @apply border-b border-surface-border hover:bg-white/5 transition-colors;
+  }
+
+  .table-th {
+    @apply text-xs text-gray-400 uppercase tracking-wide pb-2 text-left;
+  }
+
+  .table-td {
+    @apply py-3 text-sm font-mono;
+  }
+}
